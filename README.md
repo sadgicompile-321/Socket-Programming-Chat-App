@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python Chat Application
 
 This is a simple chat application made in Python.
@@ -27,3 +28,7 @@ Now we can send messages from one window to the other.
 - Socket
 - Tkinter
 - Threading
+=======
+# Socket-Programming-Chat-App
+A real-time Python chat application using socket programming, TCP communication, and multithreading for seamless client-server messaging.
+>>>>>>> 6c15cd8b986af0254aea3133064069c6ec050180
